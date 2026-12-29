@@ -1,4 +1,4 @@
-# MocapReciever
+# MocapReceiver
 
 A Windows C++ application that receives live motion capture data from a
 Rokoko suit and shows it as a moving stick-figure skeleton in real time.
